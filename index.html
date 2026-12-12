@@ -37,7 +37,16 @@
                 <div class="bio">{{ profile.bio | markdownify }}</div>
                 <ul class="contact-links">
                     {% for link in profile.contacts %}
-                    <li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>
+                    <li>
+                        <a href="{{ link.url | escape }}"{% if link.icon %} aria-label="{{ link.label | escape }}" title="{{ link.label | escape }}"{% endif %}>
+                            {% if link.icon %}
+                            <span class="contact-icon contact-icon--{{ link.icon | escape }}" aria-hidden="true"></span>
+                            {% if link.marker %}<span class="contact-marker" aria-hidden="true">{{ link.marker | escape }}</span>{% endif %}
+                            {% else %}
+                            {{ link.label | escape }}
+                            {% endif %}
+                        </a>
+                    </li>
                     {% endfor %}
                 </ul>
             </div>

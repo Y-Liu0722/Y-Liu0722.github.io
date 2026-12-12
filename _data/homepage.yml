@@ -1,11 +1,13 @@
 name: Yang Liu
 name_zh: 刘洋
-field: Applied cryptography
+field: Cryptography
 description: Yang Liu, Ph.D. student at Bocconi University working on applied cryptography, secure computation, and zero-knowledge proofs.
 affiliation: Ph.D. student, Bocconi University
 bio: >-
-  I study cryptographic protocols for computing with private data and verifying
-  computation. I am advised by [Emmanuela Orsini](https://cseao.github.io/).
+  I work primarily on applied cryptography, especially protocols for computing
+  on private data and verifying results. I am also interested in the
+  theoretical foundations of cryptography. My supervisor is
+  [Emmanuela Orsini](https://cseao.github.io/).
 
 portrait:
   path: static/assets/img/portrait.webp
@@ -15,10 +17,15 @@ portrait:
 
 contacts:
   - label: University email
+    icon: envelope
+    marker: U
     url: mailto:yang.liu2@phd.unibocconi.it
   - label: Personal email
+    icon: envelope
+    marker: P
     url: mailto:YangLiu.Cryptography@gmail.com
   - label: Google Scholar
+    icon: scholar
     url: https://scholar.google.com/citations?user=a2zL6IgAAAAJ
 
 research:
