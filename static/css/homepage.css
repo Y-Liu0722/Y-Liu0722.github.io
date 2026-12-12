@@ -65,9 +65,9 @@ nav a:hover, .wordmark:hover { text-decoration: underline; }
 
 .intro {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(230px, 30%);
+    grid-template-columns: minmax(0, 37rem) minmax(230px, 30%);
     align-items: center;
-    gap: clamp(2rem, 7vw, 6rem);
+    gap: clamp(2rem, 4vw, 3rem);
     padding-block: clamp(3rem, 6vw, 5rem);
 }
 
@@ -104,7 +104,7 @@ h1 span {
 }
 
 .affiliation { margin-top: .8rem; color: var(--muted); font-weight: 500; }
-.bio { max-width: 46ch; margin-top: 1.35rem; font-size: 1.06rem; }
+.bio { max-width: 58ch; margin-top: 1.35rem; font-size: 1.06rem; }
 
 .contact-links {
     display: flex;
