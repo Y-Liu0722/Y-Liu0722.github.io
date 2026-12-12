@@ -1,76 +1,36 @@
+# Yang Liu's homepage
 
+Research homepage for Yang Liu, a Ph.D. student in Computer Science at Bocconi University.
 
-![Github Forks](https://img.shields.io/github/forks/senli1073/academic-homepage-template?style=flat)
-![Github Stars](https://img.shields.io/github/stars/senli1073/academic-homepage-template?style=flat)
-![License](https://img.shields.io/github/license/senli1073/academic-homepage-template)
-![Last Commit](https://img.shields.io/github/last-commit/senli1073/academic-homepage-template)
+## Update the content
 
-# A simple Github Pages template for personal academic websites.
+Edit [`_data/homepage.yml`](_data/homepage.yml) locally or with GitHub's file editor. It contains the biography, contact links, research topics, publications, education, and personal details. Use Markdown links in `bio` and `about`.
 
-## Preview
-[![Screenshot of the Website](https://raw.githubusercontent.com/senli1073/academic-homepage-template/main/screenshot_full.png)](https://senli1073.github.io/)
+To add a publication, insert an entry under `publications`. Papers appear in the order listed.
 
-
-## Introduction
-
-This personal academic website template is based on [startbootstrap](https://github.com/StartBootstrap/startbootstrap-new-age).
-
-The template is designed to integrate Markdown files as content input.  There's no need to compile the webpage before deployment.  Upon loading, the Markdown files are automatically parsed and embedded into the page.
-
-This template supports LaTeX formula input. You can use `$...$` and `\(...\)` as delimiters for inline-math, or use `$$...$$` and `\[...\]` as delimiters for display-math. Macros such as `\ref{...}`, `\eqref{...}`, and `\begin{equation}...\end{equation}` are also supported. See [MathJax](https://docs.mathjax.org/en/latest/index.html) for more details.
-
-:milky_way: Demo: https://senli1073.github.io/
-
-
-## Getting Start
-### 1. Fork this repository
-The repository name should be `<username>.github.io`, which will also be your website's URL.
-
-
-### 2. Edit page content
-
-(1) Go to the folder where you want to store your project, and clone the new repository:
-```
-git clone https://github.com/<username>/<username>.github.io.git
-```
-The directory structure is as follows:
-
-```.
-.
-├── contents
-└── static
-    ├── assets
-    │   └── img
-    ├── css
-    └── js
+```yaml
+  - title: "My Paper: A Subtitle"
+    authors: [Y. Liu, A. Coauthor]
+    venue: Conference Name
+    year: 2027
+    links:
+      - label: Paper
+        url: https://example.org/paper
+      - label: Slides (PDF)
+        url: /static/slides/my-paper-2027.pdf
+    award: Best Paper Award
 ```
 
-(2) Modify the content of each section, which corresponds to `contents/*.md`.
+Omit `links` and `award` when they don't apply. To add a notice to a paper, follow the Cavern entry's `note` example. Quote YAML titles containing a colon followed by a space.
 
-(3) Adjust the title, copyright information, and other text of the website in `contents/config.yml`
+For inline math in a title, use LaTeX delimiters such as `\(\mathbb{Z}_{2^n}\)`. Put the title in single YAML quotes to preserve the backslashes. MathJax renders the expression in the browser.
 
-(4) Replace background image and photo with new ones for your web pages in `static/assets/img/`
+Put presentation PDFs under `static/slides/` and add a link with a URL starting with `/static/slides/`, as shown above.
 
-(5) Push it: 
-```
-git commit -am 'init'
-git push
-```
+To change the portrait, add the new image under `static/assets/img/` and update its path, description, and dimensions in the YAML file.
 
-### 3. Setup
-(1) Under your repository name, click `Settings`.
+## Preview and publish
 
-(2) In the "Code and automation" section of the sidebar, click `Pages`.
+With Jekyll installed, run `jekyll serve` in the repository root and open <http://localhost:4000>. Jekyll renders the YAML into HTML. Edit `index.html` for layout changes and `static/css/homepage.css` for visual changes.
 
-(3) Under "Build and deployment", under "Source", select Deploy from a branch. Then, use the branch dropdown menu and select a publishing source.
-
-### 4. Enjoy
-
-Fire up a browser and go to `https://<username>.github.io`
-
-> Note that it can take up to 10 minutes for changes to your site to publish after you push the changes to GitHub.
-
-
-## License
-
-Copyright Sen Li, 2023-2025. Licensed under an MIT license. You can copy and mess with this template.
+GitHub Pages builds the site from the publishing branch. If configuring Pages for the first time, select **Deploy from a branch** in **Settings > Pages**, then choose the branch and its **/ (root)** folder. Content edits go live after the updated branch deploys.

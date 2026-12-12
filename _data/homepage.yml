@@ -1,0 +1,79 @@
+name: Yang Liu
+name_zh: 刘洋
+field: Applied cryptography
+description: Yang Liu, Ph.D. student at Bocconi University working on applied cryptography, secure computation, and zero-knowledge proofs.
+affiliation: Ph.D. student, Bocconi University
+bio: >-
+  I study cryptographic protocols for computing with private data and verifying
+  computation. I am advised by [Emmanuela Orsini](https://cseao.github.io/).
+
+portrait:
+  path: static/assets/img/portrait.webp
+  alt: Yang Liu outdoors
+  width: 850
+  height: 638
+
+contacts:
+  - label: University email
+    url: mailto:yang.liu2@phd.unibocconi.it
+  - label: Personal email
+    url: mailto:YangLiu.Cryptography@gmail.com
+  - label: Google Scholar
+    url: https://scholar.google.com/citations?user=a2zL6IgAAAAJ
+
+research:
+  - Secure multiparty computation
+  - Verifiable computation
+  - Zero-knowledge proofs
+
+# Publications appear in the order listed here.
+# Use \( ... \) for inline LaTeX in titles.
+publications:
+  - title: 'Cavern: Efficient Honest-Majority Maliciously Secure \((2+1)\)-PC for \(\mathbb{Z}_{2^n}\) via DPFs'
+    authors: [Y. Liu, L. F. Zhang]
+    venue: IEEE Symposium on Security and Privacy
+    year: 2026
+    links:
+      - label: Paper
+        url: https://ieeexplore.ieee.org/abstract/document/11573518
+        accessible_label: Read the Cavern paper on IEEE Xplore
+      - label: Slides (PDF)
+        url: /static/slides/cavern-ieee-sp-2026.pdf
+        accessible_label: Cavern presentation slides (PDF)
+    note:
+      label: Security note.
+      text: >-
+        Subsequent analysis identified a security flaw in the proposed protocol,
+        which should be considered insecure. We are working to address the flaw.
+  - title: Verifiable Information-Theoretic HSS over General Adversary Structures
+    authors: [Y. Liu, L. F. Zhang]
+    venue: Information Security Conference
+    year: 2026
+    links:
+      - label: Slides (PDF)
+        url: /static/slides/verifiable-hss-isc-2026.pdf
+        accessible_label: Verifiable HSS presentation slides (PDF)
+    award: Best Paper Award
+
+# Authors that exactly match this name are shown in bold.
+publication_name: Y. Liu
+
+about: >-
+  Before Bocconi, I earned my M.E. at ShanghaiTech University,
+  where I was advised by [Liang Feng Zhang](https://sist.shanghaitech.edu.cn/zhanglf_en/main.htm).
+
+education:
+  - years: 2026-present
+    university: Bocconi University
+    degree: Ph.D. in Computer Science
+  - years: 2022-2026
+    university: ShanghaiTech University
+    degree: M.E. in Computer Science and Technology
+  - years: 2018-2022
+    university: Harbin Engineering University
+    degree: B.E. in Computer Science and Technology
+
+interests: Outside research, I enjoy cycling, badminton, table tennis, movies, travel, and mahjong.
+skills: C/C++, Go, Python, Rust, and SQL. I speak native Chinese and fluent English.
+
+goatcounter_url: https://yang-liu.goatcounter.com/count
