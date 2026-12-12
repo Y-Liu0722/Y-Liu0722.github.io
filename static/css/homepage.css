@@ -143,8 +143,6 @@ h1 span {
     content: "";
 }
 
-.contact-marker { font: 600 .68rem/1 var(--mono); }
-
 .contact-icon--envelope::before {
     inset: 3px 0;
     border: 2px solid currentColor;
@@ -222,14 +220,13 @@ h2 { font: 400 1.65rem/1.25 var(--serif); letter-spacing: -.025em; }
 
 .paper + .paper { border-top: 1px solid var(--rule); margin-top: 1.35rem; padding-top: 1.3rem; }
 .venue { margin-bottom: .35rem; }
-h3 { max-width: 49ch; font: 400 1.4rem/1.28 var(--serif); }
+h3 { font: 400 1.4rem/1.28 var(--serif); }
 .authors, .paper-links, .award { margin-top: .4rem; font-size: .91rem; }
 .authors { color: var(--muted); }
 .paper-links { display: flex; flex-wrap: wrap; gap: .35rem 1rem; padding: 0; list-style: none; }
 .award { color: var(--accent); font-weight: 600; }
 
 .notice {
-    max-width: 68ch;
     margin-top: .85rem;
     padding: .55rem .8rem;
     border-left: 2px solid #9a6b40;
@@ -238,7 +235,6 @@ h3 { max-width: 49ch; font: 400 1.4rem/1.28 var(--serif); }
     font-size: .875rem;
 }
 
-.about-copy, .personal { max-width: 65ch; }
 .education { margin-block: 1rem 1.25rem; }
 .education div { display: grid; grid-template-columns: 8rem 1fr; gap: .25rem .75rem; padding-block: .4rem; }
 .education dt { padding-top: .25rem; }

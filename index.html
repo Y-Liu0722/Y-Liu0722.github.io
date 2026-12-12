@@ -9,7 +9,7 @@
     <meta name="description" content="{{ profile.description | escape }}">
     <meta name="theme-color" content="#f8f7f2">
     <title>{{ profile.name | escape }} - {{ profile.field | escape }}</title>
-    <link rel="stylesheet" href="{{ '/static/css/homepage.css' | relative_url }}?v=2">
+    <link rel="stylesheet" href="{{ '/static/css/homepage.css' | relative_url }}?v=3">
     <script>window.MathJax = { output: { linebreaks: { inline: false } } };</script>
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-svg.js"></script>
     {% if profile.goatcounter_url %}
@@ -41,7 +41,6 @@
                         <a href="{{ link.url | escape }}"{% if link.icon %} aria-label="{{ link.label | escape }}" title="{{ link.label | escape }}"{% endif %}>
                             {% if link.icon %}
                             <span class="contact-icon contact-icon--{{ link.icon | escape }}" aria-hidden="true"></span>
-                            {% if link.marker %}<span class="contact-marker" aria-hidden="true">{{ link.marker | escape }}</span>{% endif %}
                             {% else %}
                             {{ link.label | escape }}
                             {% endif %}

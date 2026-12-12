@@ -18,11 +18,9 @@ portrait:
 contacts:
   - label: University email
     icon: envelope
-    marker: U
     url: mailto:yang.liu2@phd.unibocconi.it
   - label: Personal email
     icon: envelope
-    marker: P
     url: mailto:YangLiu.Cryptography@gmail.com
   - label: Google Scholar
     icon: scholar
@@ -67,7 +65,7 @@ publication_name: Y. Liu
 
 about: >-
   Before Bocconi, I earned my M.E. at ShanghaiTech University,
-  where I was advised by [Liang Feng Zhang](https://sist.shanghaitech.edu.cn/zhanglf_en/main.htm).
+  where I was supervised by [Liang Feng Zhang](https://sist.shanghaitech.edu.cn/zhanglf_en/main.htm).
 
 education:
   - years: 2026-present
