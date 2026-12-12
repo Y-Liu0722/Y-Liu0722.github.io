@@ -8,6 +8,8 @@ bio: >-
   on private data and verifying results. I am also interested in the
   theoretical foundations of cryptography. My supervisor is
   [Prof. Emmanuela Orsini](https://cseao.github.io/).
+  Before Bocconi, I earned a master's degree at ShanghaiTech University,
+  where I was supervised by [Prof. Liang Feng Zhang](https://sist.shanghaitech.edu.cn/zhanglf_en/main.htm).
 
 portrait:
   path: static/assets/img/portrait.webp
@@ -62,10 +64,6 @@ publications:
 
 # Authors that exactly match this name are shown in bold.
 publication_name: Y. Liu
-
-about: >-
-  Before Bocconi, I earned my M.E. at ShanghaiTech University,
-  where I was supervised by [Prof. Liang Feng Zhang](https://sist.shanghaitech.edu.cn/zhanglf_en/main.htm).
 
 education:
   - years: 2026-present

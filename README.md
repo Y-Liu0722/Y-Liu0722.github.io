@@ -4,7 +4,7 @@ Research homepage for Yang Liu, a Ph.D. student in Computer Science at Bocconi U
 
 ## Update the content
 
-Edit [`_data/homepage.yml`](_data/homepage.yml) locally or with GitHub's file editor. It contains the biography, contact links, research topics, publications, education, and personal details. Use Markdown links in `bio` and `about`.
+Edit [`_data/homepage.yml`](_data/homepage.yml) locally or with GitHub's file editor. It contains the biography, contact links, research topics, publications, education, and personal details. Use Markdown links in `bio`.
 
 To add a publication, insert an entry under `publications`. Papers appear in the order listed.
 
