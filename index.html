@@ -9,7 +9,7 @@
     <meta name="description" content="{{ profile.description | escape }}">
     <meta name="theme-color" content="#f8f7f2">
     <title>{{ profile.name | escape }} - {{ profile.field | escape }}</title>
-    <link rel="stylesheet" href="{{ '/static/css/homepage.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/static/css/homepage.css' | relative_url }}?v=2">
     <script>window.MathJax = { output: { linebreaks: { inline: false } } };</script>
     <script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-svg.js"></script>
     {% if profile.goatcounter_url %}

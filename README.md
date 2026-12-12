@@ -16,7 +16,7 @@ To add a publication, insert an entry under `publications`. Papers appear in the
     links:
       - label: Paper
         url: https://example.org/paper
-      - label: Slides (PDF)
+      - label: Slides
         url: /static/slides/my-paper-2027.pdf
     award: Best Paper Award
 ```

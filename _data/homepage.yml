@@ -44,9 +44,9 @@ publications:
       - label: Paper
         url: https://ieeexplore.ieee.org/abstract/document/11573518
         accessible_label: Read the Cavern paper on IEEE Xplore
-      - label: Slides (PDF)
+      - label: Slides
         url: /static/slides/cavern-ieee-sp-2026.pdf
-        accessible_label: Cavern presentation slides (PDF)
+        accessible_label: Cavern presentation slides
     note:
       label: Security note.
       text: >-
@@ -57,9 +57,9 @@ publications:
     venue: Information Security Conference
     year: 2026
     links:
-      - label: Slides (PDF)
+      - label: Slides
         url: /static/slides/verifiable-hss-isc-2026.pdf
-        accessible_label: Verifiable HSS presentation slides (PDF)
+        accessible_label: Verifiable HSS presentation slides
     award: Best Paper Award
 
 # Authors that exactly match this name are shown in bold.
