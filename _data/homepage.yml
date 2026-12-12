@@ -7,7 +7,7 @@ bio: >-
   I work primarily on applied cryptography, especially protocols for computing
   on private data and verifying results. I am also interested in the
   theoretical foundations of cryptography. My supervisor is
-  [Emmanuela Orsini](https://cseao.github.io/).
+  [Prof. Emmanuela Orsini](https://cseao.github.io/).
 
 portrait:
   path: static/assets/img/portrait.webp
@@ -65,7 +65,7 @@ publication_name: Y. Liu
 
 about: >-
   Before Bocconi, I earned my M.E. at ShanghaiTech University,
-  where I was supervised by [Liang Feng Zhang](https://sist.shanghaitech.edu.cn/zhanglf_en/main.htm).
+  where I was supervised by [Prof. Liang Feng Zhang](https://sist.shanghaitech.edu.cn/zhanglf_en/main.htm).
 
 education:
   - years: 2026-present
