@@ -57,6 +57,9 @@ publications:
     venue: Information Security Conference
     year: 2026
     links:
+      - label: Paper
+        url: https://arxiv.org/abs/2612.34679
+        accessible_label: Read the preprint version on arXiv 
       - label: Slides
         url: /static/slides/verifiable-hss-isc-2026.pdf
         accessible_label: Verifiable HSS presentation slides
